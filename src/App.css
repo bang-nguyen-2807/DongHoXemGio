@@ -1,0 +1,15 @@
+.containerTieuDe{
+    display: flex;
+    align-items: center;
+    justify-content: center; 
+    margin: 0;
+    padding: 0;
+}
+.tieuDe{
+    font-size: 3rem;
+    font-weight: 800;
+    background: linear-gradient(90deg, #FFD166, #FF6B6B);
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+}

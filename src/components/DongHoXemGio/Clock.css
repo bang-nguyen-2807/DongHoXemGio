@@ -1,0 +1,77 @@
+.containerClock {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 70vh;
+}
+.boxContainerClock {
+  background-color: rgba(255, 255, 255, 0.15);
+  padding: 40px 50px;
+  border-radius: 20px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1px solid rgba(255, 255, 255, 0.25);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.3);
+  animation: fadeIn 1s ease;
+}
+.boxContainerClock h1{
+    color: #fff;
+    margin: 10px 0;
+    font-size: 45px;
+    text-shadow: 0 0 5px rgba(255, 255, 255, 0.3);
+    letter-spacing: 2px; /* khoảng cách từng chữ*/
+}
+.boxContainerClock button {
+    margin-top: 20px;
+    padding: 12px 30px;
+    border: none;
+    background: #ffffff;
+    color: #283e51;
+    font-size: 18px;
+    font-weight: bold;
+    border-radius: 30px;
+    cursor: pointer;
+    transition: 0.3s ease;
+    box-shadow: 0 0 10px rgba(255, 255, 255, 0.4);
+  }
+  
+  .boxContainerClock button:hover {
+    background: #e8e8e8;
+    transform: scale(1.05);
+  }
+  
+  .boxContainerClock button:active {
+    transform: scale(0.97);
+  }
+  
+  /* Animation */
+  @keyframes fadeIn {
+    from {
+      opacity: 0;
+      transform: translateY(15px);
+    }
+    to {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+  
+  /* Responsive cho mobile */
+  @media (max-width: 480px) {
+    .boxContainerClock {
+      width: 90%;
+      padding: 30px 20px;
+    }
+  
+    .boxContainerClock h1 {
+      font-size: 32px;
+    }
+  
+    .boxContainerClock button {
+      width: 100%;
+    }
+  }

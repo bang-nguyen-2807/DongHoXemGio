@@ -1,0 +1,83 @@
+.containerStopWatch {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 70vh;
+  }
+  
+  .boxContainerStopWatch {
+    background-color: rgba(255, 255, 255, 0.15);
+    padding: 40px 50px;
+    border-radius: 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    border: 1px solid rgba(255, 255, 255, 0.25);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.3);
+    animation: fadeIn 1s ease;
+  }
+  
+  /* Tiêu đề và số */
+  .boxContainerStopWatch h1 {
+    color: #fff;
+    margin: 15px 0;
+    font-size: 45px;
+    letter-spacing: 2px;
+    text-shadow: 0 0 5px rgba(255, 255, 255, 0.3);
+  }
+  
+  /* Nút bấm */
+  .boxContainerStopWatch button {
+    padding: 12px 30px;
+    margin: 10px 8px;
+    font-size: 18px;
+    font-weight: bold;
+    border-radius: 30px;
+    border: none;
+    cursor: pointer;
+    background: #ffffff;
+    color: #283e51;
+    transition: 0.3s ease;
+    box-shadow: 0 0 10px rgba(255, 255, 255, 0.4);
+  }
+  
+  .boxContainerStopWatch button:hover {
+    background: #e8e8e8;
+    transform: scale(1.07);
+  }
+  
+  .boxContainerStopWatch button:active {
+    transform: scale(0.95);
+  }
+  
+  /* Animation giống Clock */
+  @keyframes fadeIn {
+    from {
+      opacity: 0;
+      transform: translateY(15px);
+    }
+    to {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+  
+  /* Responsive */
+  @media (max-width: 480px) {
+    .boxContainerStopWatch {
+      width: 90%;
+      padding: 30px 20px;
+    }
+  
+    .boxContainerStopWatch h1 {
+      font-size: 35px;
+    }
+  
+    .boxContainerStopWatch button {
+      width: 100%;
+    }
+  }
+  
